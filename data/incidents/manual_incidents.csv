@@ -1,0 +1,11 @@
+incident_id,job_name,error,severity,resolution
+
+1,Finance_ETL,ORA-12170 TNS Connect Timeout,HIGH,Restart DB Listener
+
+2,Customer_Load,Disk Full,MEDIUM,Clear Temp Files
+
+3,Payment_Sync,Authentication Failed,HIGH,Verify Credentials
+
+4,Inventory_Update,File Not Found,MEDIUM,Verify File Path
+
+5,Daily_Report,Job Timeout,HIGH,Retry Job
