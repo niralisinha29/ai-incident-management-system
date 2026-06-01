@@ -9,3 +9,23 @@ incident_id,job_name,error,severity,resolution
 4,Inventory_Update,File Not Found,MEDIUM,Verify File Path
 
 5,Daily_Report,Job Timeout,HIGH,Retry Job
+
+
+
+6,Finance_ETL,Database Unreachable,HIGH,Check DB Connectivity
+7,Customer_Load,Network Timeout,MEDIUM,Verify Network Connectivity
+8,Payment_Sync,Token Expired,MEDIUM,Refresh Authentication Token
+9,Inventory_Update,Permission Denied,HIGH,Check User Access
+10,Daily_Report,Memory Exceeded,HIGH,Increase Memory Allocation
+
+11,Finance_ETL,Connection Refused,HIGH,Verify DB Listener Status
+12,Customer_Load,DNS Resolution Failure,MEDIUM,Verify DNS Configuration
+13,Payment_Sync,Access Denied,HIGH,Verify User Permissions
+14,Inventory_Update,Storage Limit Exceeded,MEDIUM,Archive Old Files
+15,Daily_Report,Out Of Memory,HIGH,Increase JVM Memory
+
+16,Billing_Process,Deadlock Detected,HIGH,Restart Transaction Process
+17,Customer_Sync,API Response Timeout,MEDIUM,Retry API Request
+18,Loan_Processing,Invalid Credentials,HIGH,Update Service Credentials
+19,Risk_Analysis,Corrupted Input File,MEDIUM,Replace Input File
+20,Monthly_Audit,Dependency Job Failure,HIGH,Run Prerequisite Job
